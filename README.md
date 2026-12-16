@@ -11,7 +11,7 @@ This project explores the fundamentals of reinforcement learning, environment in
 ## Environment
 
 - **Environment:** CartPole-v1
-- **Library:** Gymnasium
+- **Library:** Pytorch
 - **Field:** Reinforcement Learning
 - **Objective:** Keep the pole balanced and maximize the cumulative reward.
 
