@@ -27,7 +27,7 @@ cd Cartpole-v1
 Install the required dependency:
 
 ```bash
-pip install gymnasium[classic-control]
+pip install pygame-ce
 ```
 
 Run your project using the appropriate Python entry-point script.
